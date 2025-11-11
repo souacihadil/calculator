@@ -1,0 +1,8 @@
+.App{
+  font-family: Arial, sans-serif;
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background: #f0f3f8;
+}

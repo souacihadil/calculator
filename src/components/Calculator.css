@@ -1,0 +1,92 @@
+/* الحاوية العامة */
+.calculator {
+  width: 380px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #1e1e2f, #2d2d44);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* شاشة العرض */
+.display {
+  background: #111;
+  color: #0ff4f2;
+  font-size: 2.2rem;
+  font-weight: bold;
+  padding: 16px;
+  border-radius: 12px;
+  text-align: right;
+  min-height: 60px;
+  margin-bottom: 16px;
+  box-shadow: inset 0 0 10px rgba(0, 255, 255, 0.2);
+  overflow-x: auto;
+}
+
+/* لوحة الأزرار (grid) */
+.button-panel {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 أعمدة متساوية */
+  grid-auto-rows: 70px; /* كل صف ارتفاعه ثابت */
+  gap: 12px;
+}
+
+/* الزر العام */
+.calc-button {
+  font-size: 1.3rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  background: #3a3a55;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* تأثير عند المرور والضغط */
+.calc-button:hover {
+  background: #50507a;
+  transform: translateY(-2px);
+}
+.calc-button:active {
+  transform: translateY(1px);
+  box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* أنماط خاصة للأزرار */
+.calc-button.operator {
+  background: #ff9800;
+  color: #fff;
+}
+.calc-button.operator:hover {
+  background: #ffac33;
+}
+
+.calc-button.equal {
+  background: #4caf50;
+  color: #fff;
+  grid-column: span 2; /* زر = ياخد عرض عمودين */
+}
+.calc-button.equal:hover {
+  background: #66bb6a;
+}
+
+.calc-button.zero {
+  grid-column: span 2; /* زر 0 أعرض (ياخد خانتين) */
+}
+
+.calc-button.control {
+  background: #f44336;
+  color: #fff;
+}
+.calc-button.control:hover {
+  background: #ff6659;
+}
